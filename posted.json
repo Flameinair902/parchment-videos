@@ -823,5 +823,26 @@
       "https://www.geolsoc.org.uk/Plate-Tectonics/Chap3-Plate-Margins/Divergent/Mid-Atlantic-Ridge"
     ],
     "youtube_error": "Metricool account limit"
+  },
+  {
+    "date": "2026-12-01",
+    "time": "12:45",
+    "style": "parchment",
+    "topic": "Alcock and Brown flew the first nonstop transatlantic flight (St John's to a bog near Clifden, 14-15 June 1919, ~3,040 km, ~16 h), 8 years before Lindbergh's 1927 solo flight",
+    "kind": "historic route",
+    "hook_type": "contradiction of two familiar things",
+    "title": "They beat Lindbergh by / 8 YEARS",
+    "yt_title": "They beat Lindbergh across the Atlantic by 8 years #Shorts",
+    "video": "v/2026-12-01-1245-lindbergh-beaten-8-years.mp4",
+    "instagram_media_id": null,
+    "youtube_video_id": "wWedgwPs2mY",
+    "metricool_post_id": 449349109,
+    "experiment": "Familiar-name myth-bust on a parchment map with a claim-first statement hook (not a question), number in title; 23.0 s, 60 words",
+    "narration": "They beat Lindbergh across the Atlantic by eight years. June nineteen nineteen. A war bomber leaves Newfoundland. Then fog swallows them. No sea, no stars to steer by. At three a.m., a snowstorm. Ice coats the engines. Sixteen hours later, they flip nose-first into an Irish bog. So why is Lindbergh famous? He flew alone. Alcock and Brown flew first.",
+    "sources": [
+      "https://www.britannica.com/topic/first-nonstop-transatlantic-flight-of-1919",
+      "https://en.wikipedia.org/wiki/Transatlantic_flight_of_Alcock_and_Brown",
+      "https://airandspace.si.edu/explore/stories/charles-lindbergh"
+    ]
   }
 ]

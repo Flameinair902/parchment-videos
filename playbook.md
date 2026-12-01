@@ -3,20 +3,17 @@
 Rewritten by every scheduled run after it refreshes the numbers. Rules here steer topic, hook, title, pacing and captions.
 Evidence counts only posts over 20 h old. A rule moves to **Do** or **Avoid** only with at least 2 supporting posts; one-off signals stay under **Watching**.
 
-Last updated: 2026-11-28 12:50 (24 posts over 20 h with IG metrics, 18 with YT views; Magellan only 18 h old)
+Last updated: 2026-12-01 12:45 (20 posts with YT views over 20 h; IG posting stopped 2026-11-28, IG metrics kept as history)
 
 ## What the numbers say
-- YT leaders: moons vs Mercury 1,786, Sun 400x Moon 1,295, Pluto 1,240, Proxima 1,089, pencil 990, carton 874. YT median ~288; IG median ~150.
-- Top 3 YT all cosmic, familiar bodies, number or flip in the title, 21-24 s; bottom 3 YT (Pony Express 6, smoke alarm 7, Betelgeuse 7) are 25-29 s or obscure/warning hooks.
-- IG still led only by Tea Race 1,309 (skip 0.33); everything else 115-230. Bottom IG: bacteria 115, smoke alarm 116, Nellie Bly 118.
-- Contradiction of two familiar things (11 old posts): YT mean 800, skip 0.47, retention 0.42. Best hook group by far.
-- Spoken question hook (2 old posts): skip 0.44 mean, both below the 0.50 average; YT 1,089 (Proxima); Detroit IG 137 (no YT).
-- Styles: cosmic skip 0.42 / YT 1,083 / ret 0.44; exploded YT 486 (skip 0.60); parchment IG 346 (Tea Race); data YT 266, ret 0.46; lowpoly YT 164.
-- Style scores 12:35 run (views x (1-skip), last 5 over 20 h): cosmic 725, parchment 289 (last style, excluded), exploded 252, data 209, lowpoly 176. Drew data (p 0.15).
-- Data's only YT hit is the price-collapse DNA post (663); its myth-bust and body/history posts are weak.
-- Length: 21-24 s posts retain ~0.38-0.45; 27 s+ ~0.25.
-- Post hour: 12:xx skip 0.47 / YT 630 (15); 18:xx skip 0.54 / YT 401 (9).
-- Comment prompts: 8 tried, 0-3 interactions each.
+- YouTube is now the only measure. YT leaders: moons vs Mercury 1,787, Sun 400x Moon 1,296, Pluto 1,254, Proxima 1,138, pencil 990, carton 874. YT median ~286.
+- Top 6 all "contradiction of two familiar things", 21-24 s, 60-65 words, a number or flip in the title. Bottom (Pony Express 6, trees vs stars 3, Sun tiny 7, ceiling 8, elephants 39) are mostly 25-29 s, obscure subjects, warnings, or label-style titles; trees vs stars was an early post (first day of the channel).
+- Contradiction of two familiar things (11 with YT): mean 773. Race/stakes (3): 373. Every other hook type had 1 post, all under 700.
+- Styles (YT mean): cosmic 1,096 (5), exploded 487 (4), parchment 416 (2), data 266 (4), lowpoly 218 (5).
+- Spoken question hook: Proxima 1,138 is the only one with YT data; Detroit, Magellan and Moon drift never reached YouTube (Metricool limit).
+- Length: posts 21-24 s average far above 25 s+ posts on YT.
+- Post hour: 12:xx and 18:xx similar on YT once early posts are excluded.
+- Metricool Free plan: 20 posts a month. Nov ran out on the 27th; Dec 1 resets.
 
 ## Do
 - Put a **concrete number in the hook line, title or first screen**.
@@ -38,11 +35,10 @@ Last updated: 2026-11-28 12:50 (24 posts over 20 h with IG metrics, 18 with YT v
 - Spending experiments on comment prompts. Keep one short open question.
 
 ## Watching (not a rule yet)
-- Spoken hook as a question, claim + number on the title card: Proxima win (YT 1,089, skip 0.44); Detroit (lowpoly) low skip 0.43 but IG only 137 and no YT. Lowers skip; views not yet proven. Magellan (parchment) and Moon (data) pending.
-- Myth-bust of a familiar name on a parchment map (Magellan): untested before; lowpoly Great Wall was weak.
+- Spoken hook as a question, claim + number on the title card: Proxima win (YT 1,089, skip 0.44); Detroit (lowpoly) low skip 0.43 but IG only 137 and no YT. Lowers skip; views not yet proven. Detroit, Magellan and Moon drift never posted to YT, so still untested there.
+- Myth-bust of a familiar name on a parchment map (Magellan had no YT post; Lindbergh 2026-12-01 is the first YT test, claim-first statement hook).
 - Lowpoly geography flips (Panama sail east YT 434; Detroit drive south pending): the one lowpoly angle that has worked.
 - Data style on everyday/body or history topics: 2 weak IG posts (Cleopatra, bacteria). One more weak one makes it an Avoid. Data on a familiar space comparison (Moon vs fingernails) is being tested.
-- Post hour: midday beats evening on both platforms. Runs can't change post time; note for Swarup.
 - Payoff spoken in the hook line: Cleopatra weak, cosmic claim-first posts won. Likely style, not timing.
 
 ## Experiment log
@@ -57,5 +53,6 @@ Last updated: 2026-11-28 12:50 (24 posts over 20 h with IG metrics, 18 with YT v
 - 2026-11-26 12:38 parchment / Nellie Bly: second parchment race hook. Result (24 h): YT 161, IG 118, skip 0.51, ret 0.31. Weak: race hooks to Avoid.
 - 2026-11-26 18:44 cosmic / Proxima: spoken question hook, claim on title card. 24 h: YT 1,060, IG 140, skip 0.44, 3 interactions. Win on YT (cosmic).
 - 2026-11-27 12:45 lowpoly / Detroit to Canada, drive south: same question-hook format as Proxima ("Which way do you drive from Detroit to Canada?") in lowpoly with a geography flip; 21.7 s, 55 words. IG posted; YouTube Short failed (Metricool account limit). Result (24 h): IG 137, skip 0.43 (better than median), ret 0.32. Mixed: low skip, low reach.
-- 2026-11-27 18:40 parchment / Magellan, 1 ship of 5: second question hook outside cosmic ("Did Magellan really sail around the world?"), familiar-name flip on a map; 24.1 s, 65 words. IG posted; YouTube Short failed (Metricool account limit again). Result pending.
-- 2026-11-28 12:45 data / Moon drifts 3.8 cm a year (about fingernail speed): spoken question hook in data ("How fast is the Moon leaving us?"), hook card 3.8 cm, familiar-pair comparison bars; 22.8 s, 60 words. IG posted; YouTube Short failed again (Metricool account limit, 3rd run running). Result pending.
+- 2026-11-27 18:40 parchment / Magellan, 1 ship of 5: second question hook outside cosmic ("Did Magellan really sail around the world?"), familiar-name flip on a map; 24.1 s, 65 words. IG posted; YouTube Short failed (Metricool account limit again). Never reached YT; IG-only result not used.
+- 2026-11-28 12:45 data / Moon drifts 3.8 cm a year (about fingernail speed): spoken question hook in data ("How fast is the Moon leaving us?"), hook card 3.8 cm, familiar-pair comparison bars; 22.8 s, 60 words. IG posted; YouTube Short failed again (Metricool account limit, 3rd run running). Never reached YT; untested.
+- 2026-12-01 12:45 parchment / Alcock & Brown beat Lindbergh by 8 years: familiar-name myth-bust on a map with a claim-first statement hook (not a question), number in title; 23.0 s, 60 words. Result pending.
