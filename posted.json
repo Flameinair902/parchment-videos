@@ -396,7 +396,7 @@
       "media_saved": 0
     },
     "yt_metrics": {
-      "video_view_count": 1787,
+      "video_view_count": 1786,
       "video_like_count": 10
     }
   },
@@ -709,7 +709,7 @@
       "media_saved": 0
     },
     "yt_metrics": {
-      "video_view_count": 169,
+      "video_view_count": 170,
       "video_like_count": 1
     }
   },
@@ -740,7 +740,7 @@
       "media_saved": 0
     },
     "yt_metrics": {
-      "video_view_count": 1138,
+      "video_view_count": 1140,
       "video_like_count": 10
     }
   },
@@ -843,6 +843,31 @@
       "https://www.britannica.com/topic/first-nonstop-transatlantic-flight-of-1919",
       "https://en.wikipedia.org/wiki/Transatlantic_flight_of_Alcock_and_Brown",
       "https://airandspace.si.edu/explore/stories/charles-lindbergh"
+    ],
+    "yt_metrics": {
+      "video_view_count": 134,
+      "video_like_count": 0
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "time": "12:48",
+    "style": "cosmic",
+    "topic": "Jupiter is 11x wider than Earth (~1,321 Earths by volume); the Sun is ~10x wider than Jupiter (109 Earths across), so ~1,000 Jupiters (986 by NSSDC volumes) or 1.3 million Earths fit inside it",
+    "kind": "size comparison",
+    "hook_type": "contradiction of two familiar things",
+    "title": "1,000 JUPITERS / FIT IN THE SUN",
+    "yt_title": "1,000 Jupiters fit inside the Sun #Shorts",
+    "video": "v/2026-12-02-1239-1000-jupiters-in-sun.mp4",
+    "instagram_media_id": null,
+    "youtube_video_id": "go7JjYrPYMA",
+    "metricool_post_id": 450929371,
+    "experiment": "Second YT test of a spoken question hook ('How many Jupiters fit inside the Sun?') with claim + number on the title card, cosmic, familiar bodies; 21.6 s, 60 words",
+    "narration": "How many Jupiters fit inside the Sun? Start with Earth. Jupiter is eleven times wider, big enough to swallow thirteen hundred Earths whole. Now add the Sun. It's ten times wider than Jupiter, a hundred and nine Earths across. Fill it up, and about a thousand Jupiters fit inside. So how many Earths? One point three million Earths. One Sun.",
+    "sources": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html",
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+      "https://science.nasa.gov/jupiter/facts/"
     ]
   }
 ]
