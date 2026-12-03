@@ -241,7 +241,7 @@
     },
     "hook_type": "warning / danger at home",
     "yt_metrics": {
-      "video_view_count": 8,
+      "video_view_count": 9,
       "video_like_count": 0
     }
   },
@@ -868,6 +868,29 @@
       "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html",
       "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
       "https://science.nasa.gov/jupiter/facts/"
+    ],
+    "yt_metrics": {
+      "video_view_count": 1704,
+      "video_like_count": 27
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "time": "12:50",
+    "style": "lowpoly",
+    "topic": "Diomede Islands: Russia and the USA 3.8 km apart across the International Date Line, 21 hours apart",
+    "kind": "geography flip / border",
+    "hook_type": "contradiction of two familiar things",
+    "title": "Russia to America: / just 3.8 km",
+    "youtube_title": "Russia and America: 3.8 km apart, 21 hours apart #Shorts",
+    "video": "v/2026-12-03-1305-russia-usa-3-8-km.mp4",
+    "instagram_media_id": null,
+    "youtube_video_id": "dtRFT4w6tUU",
+    "experiment": "Spoken question hook ('How far apart are Russia and America?') with claim + number on the title card, first test outside cosmic (lowpoly geography flip of two famous countries); 21.7 s, 57 words",
+    "narration": "How far apart are Russia and America? In the icy Bering Strait, Russia's Big Diomede island stares across at America's Little Diomede. The gap is just three point eight kilometres. But the Date Line runs right through it. In winter, Big Diomede runs twenty-one hours ahead. So look across: what are you seeing? Four kilometres away: tomorrow.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diomede_Islands",
+      "https://www.britannica.com/place/Diomede-Islands"
     ]
   }
 ]
