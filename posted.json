@@ -845,7 +845,7 @@
       "https://airandspace.si.edu/explore/stories/charles-lindbergh"
     ],
     "yt_metrics": {
-      "video_view_count": 134,
+      "video_view_count": 136,
       "video_like_count": 0
     }
   },
@@ -870,8 +870,8 @@
       "https://science.nasa.gov/jupiter/facts/"
     ],
     "yt_metrics": {
-      "video_view_count": 1704,
-      "video_like_count": 27
+      "video_view_count": 2136,
+      "video_like_count": 29
     }
   },
   {
@@ -891,6 +891,30 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Diomede_Islands",
       "https://www.britannica.com/place/Diomede-Islands"
+    ],
+    "yt_metrics": {
+      "video_view_count": 589,
+      "video_like_count": 1
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "time": "12:39",
+    "style": "cosmic",
+    "topic": "Mars (6,779 km, about half Earth's width, twice the Moon's) has no oceans, so its whole surface (~145 million km²) is about 97% of Earth's land area (~148-149 million km²; 71% of Earth is ocean)",
+    "kind": "cosmic size comparison",
+    "hook_type": "contradiction of two familiar things",
+    "title": "MARS HAS 97% / OF EARTH'S LAND",
+    "youtube_title": "Why does Mars have 97% of Earth's land? #Shorts",
+    "video": "v/2026-12-04-1239-mars-land.mp4",
+    "instagram_media_id": null,
+    "youtube_video_id": "4RNKDZQQ-kw",
+    "experiment": "YouTube title phrased as a question with the number (all previous YT titles were statements); everything else per Do; also first area/land comparison in cosmic; 21.4 s, 65 words",
+    "narration": "How much land does Mars really have? Start with Mars. It's small, only about twice as wide as our Moon. Earth is nearly twice as wide again. But seventy-one percent of Earth is covered by ocean. Mars has no oceans at all. So if you add up all of its dry land, how does it compare with ours? Half the size. Almost the same land.",
+    "sources": [
+      "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Facts_about_Mars",
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+      "https://www.britannica.com/summary/Earth"
     ]
   }
 ]
