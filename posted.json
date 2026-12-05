@@ -396,7 +396,7 @@
       "media_saved": 0
     },
     "yt_metrics": {
-      "video_view_count": 1786,
+      "video_view_count": 1789,
       "video_like_count": 10
     }
   },
@@ -845,7 +845,7 @@
       "https://airandspace.si.edu/explore/stories/charles-lindbergh"
     ],
     "yt_metrics": {
-      "video_view_count": 136,
+      "video_view_count": 135,
       "video_like_count": 0
     }
   },
@@ -870,7 +870,7 @@
       "https://science.nasa.gov/jupiter/facts/"
     ],
     "yt_metrics": {
-      "video_view_count": 2136,
+      "video_view_count": 2200,
       "video_like_count": 29
     }
   },
@@ -893,7 +893,7 @@
       "https://www.britannica.com/place/Diomede-Islands"
     ],
     "yt_metrics": {
-      "video_view_count": 589,
+      "video_view_count": 531,
       "video_like_count": 1
     }
   },
@@ -915,6 +915,10 @@
       "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Facts_about_Mars",
       "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
       "https://www.britannica.com/summary/Earth"
-    ]
+    ],
+    "yt_metrics": {
+      "video_view_count": 3,
+      "video_like_count": 0
+    }
   }
 ]
