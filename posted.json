@@ -920,5 +920,26 @@
       "video_view_count": 3,
       "video_like_count": 0
     }
+  },
+  {
+    "date": "2026-12-05",
+    "time": "12:44",
+    "style": "data",
+    "topic": "Driving nonstop at 100 km/h: Sun (149.6 million km) ~171 years, Mars at its 2003 closest pass (55.76 million km) ~64 years, Moon (384,400 km) ~5 months; Sun ~390x farther than the Moon; sunlight takes ~8 min 20 s",
+    "kind": "surprising statistic / space distance",
+    "hook_type": "contradiction of two familiar things",
+    "title": "Driving to the Sun takes 171 years",
+    "youtube_title": "Driving to the Sun takes 171 years #Shorts",
+    "video": "https://flameinair902.github.io/parchment-videos/v/2026-12-05-1239-drive-to-sun.mp4",
+    "instagram_media_id": null,
+    "youtube_video_id": "KJqm4VrITXA",
+    "experiment": "Data style on a familiar space comparison (cosmic's winning subject in the data look); spoken question hook with 171 on the hook card; statement YT title with number (after the Mars question-title flop); 21.2 s, 58 words",
+    "narration": "How long would it take to drive to the Sun? A hundred and seventy-one years. Nonstop. Mars, at its closest: over sixty years. But the Moon? About five months. The Sun is a hundred and fifty million kilometres away. Three hundred and ninety times further. So how long does sunlight take? Sunlight takes eight minutes to get here.",
+    "sources": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+      "https://www.iau.org/static/resolutions/IAU2012_English.pdf",
+      "https://www.esa.int/Science_Exploration/Space_Science/Space_sensations/Close_encounters_with_Mars"
+    ]
   }
 ]
