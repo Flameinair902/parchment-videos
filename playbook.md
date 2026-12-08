@@ -3,17 +3,17 @@
 Rewritten by every scheduled run after it refreshes the numbers. Rules here steer topic, hook, title, pacing and captions.
 Evidence counts only posts over 20 h old. A rule moves to **Do** or **Avoid** only with at least 2 supporting posts; one-off signals stay under **Watching**.
 
-Last updated: 2026-12-07 12:45 (26 posts with YT views over 20 h; IG posting stopped 2026-11-28, IG metrics kept as history)
+Last updated: 2026-12-08 12:45 (27 posts with YT views over 20 h; IG posting stopped 2026-11-28, IG metrics kept as history)
 
 ## What the numbers say
-- YouTube is the only measure. Leaders: 1,000 Jupiters 2,222, moons vs Mercury 1,789, Sun 400x Moon 1,296, Pluto 1,254, Asia vs Moon 1,186, Proxima 1,140. YT median 307 (26 posts over 20 h).
+- YouTube is the only measure. Leaders: 1,000 Jupiters 2,223, moons vs Mercury 1,789, Sun 400x Moon 1,296, Pluto 1,254, Asia vs Moon 1,207, Proxima 1,140. YT median 288 (27 posts over 20 h).
 - Top 3 (Jupiters, moons, Sun/Moon) are all cosmic, familiar bodies, contradiction hook, 21-24 s, statement title with a number. Bottom 3 (trees vs stars 3, Mars 6, Pony Express 6): question title, label title without a number, or 25 s+.
-- Contradiction of two familiar things (17): mean 756. Race/stakes (3): 374. Huge number / price collapse (1, DNA cost, data): 663, best data post. Every other hook type 1 post each, all under 100.
-- Styles (YT mean, last 5): cosmic 1,162, exploded 487, parchment 323, lowpoly 317, data 266.
-- Asia vs Moon (area comparison, statement title) 1,186 in 24 h vs Mars (same idea, question title) 6: the question title, not the area angle, sank Mars.
-- Spoken question hook: mean 892 (6) vs 471 without (20). Statement titles with a number: 662 (15) vs 440 without (11).
-- Length: 21-24 s mean 636 (21) vs 283 for 25 s+ (5).
-- Metricool Free plan: 20 posts a month. Dec used 7 after this run.
+- Contradiction of two familiar things (17): mean 768. Race/stakes (3): 374. Huge number / price collapse (2, data): 410 (DNA 663, solar 156). Every other hook type 1 post each, all under 100.
+- Styles (YT mean, last 5): cosmic 1,166, exploded 487, parchment 323, lowpoly 317, data 297.
+- Every cosmic post with a statement title and familiar bodies beat 1,100; the two cosmic flops had a question title (Mars 6) or an unfamiliar star (Sirius/Rigel 7).
+- Spoken question hook: mean 921 (6) vs ~470 without. Statement titles with a number: ~650 vs ~440 without.
+- Length: 21-24 s mean ~640 vs ~280 for 25 s+.
+- Metricool Free plan: 20 posts a month. Dec used 8 after this run.
 
 ## Do
 - Put a **concrete number in the hook line, title or first screen**.
@@ -40,8 +40,9 @@ Last updated: 2026-12-07 12:45 (26 posts with YT views over 20 h; IG posting sto
 
 ## Watching (not a rule yet)
 - Parchment needs a new angle: geography or science journeys (tracked animal, drifting object) rather than famous-name history. Untested on YT.
-- Data on a 'huge number / price collapse' hook: DNA cost 663 (best data post); retested 2026-12-07 with solar prices. If it beats median again, promote it for data.
-- Data style is weak whatever the subject: Cleopatra 114, bacteria 283, drive to the Sun 238 (space topic). One more data miss moves 'data on myth/flip topics' to Avoid.
+- Data on a 'huge number / price collapse' hook: DNA 663, solar 156 (1 hit, 1 miss). Not a rule either way.
+- Data style is weak whatever the subject or hook: Cleopatra 114, bacteria 283, drive to the Sun 271, solar 156. Only DNA (27.8 s, personal 'your DNA' framing) beat median. Next data post: try a 'your/you' framing.
+- Cosmic reverse reveal (start on the small surprising object, end on Earth): testing 2026-12-08 (water ball).
 - Likes per 100 views highest on question hooks (Jupiters 1.4) and myth-busts (Pluto 1.4), but Diomede (question) only 0.2; too few posts to act on.
 
 ## Experiment log
@@ -55,4 +56,5 @@ Last updated: 2026-12-07 12:45 (26 posts with YT views over 20 h; IG posting sto
 - 2026-12-04 cosmic / Mars has 97% of Earth's land: YouTube title phrased as a question with the number ('Why does Mars have 97% of Earth's land?'); everything else per Do (spoken question hook, claim + number on title card, Mars/Moon/Earth at true scale); 21.4 s, 65 words. Result (24 h): YT 3, 0 likes. Fail: question titles moved to Avoid (2 of 2 near zero).
 - 2026-12-05 data / driving to the Sun takes 171 years (Moon 5 months, Mars 64 yrs): data style on a familiar space comparison (cosmic's winning subject in the data look); spoken question hook + 171 on the hook card, statement YT title with number; 21.2 s, 58 words. Result (24 h): YT 238, 1 like. Below median (0.8x): space subject didn't rescue data.
 - 2026-12-06 cosmic / Asia is bigger than the whole Moon (38 vs 44.6 million km²; Mercury 75, Earth's land 149): retest of an area comparison with a statement YT title ('Asia is bigger than the whole Moon'), the only change from the Mars flop; title card 'ASIA BEATS THE MOON' (no number), spoken question hook; 22.0 s, 57 words. Result (24 h): YT 1,186, 12 likes. Win (3.9x median): area comparison is fine; the Mars flop was the question title.
-- 2026-12-07 data / solar panels 490x cheaper ($128/W 1975 to $0.26/W 2024; 400 W panel $51,300 to $104): hook type 'huge number / price collapse' instead of contradiction (only change; spoken question hook, number on cards, statement YT title with number); 21.8 s, 55 words. Result pending.
+- 2026-12-07 data / solar panels 490x cheaper ($128/W 1975 to $0.26/W 2024; 400 W panel $51,300 to $104): hook type 'huge number / price collapse' instead of contradiction (only change; spoken question hook, number on cards, statement YT title with number); 21.8 s, 55 words. Result (24 h): YT 156, 1 like. Miss (0.5x median): price-collapse hook did not rescue data; stays in Watching.
+- 2026-12-08 cosmic / all Earth's water = a 1,385 km ball, smaller than the Moon (USGS): reverse reveal, small surprising object first, Moon then Earth last (only change; spoken question hook, number on title card, statement YT title, 21.2 s, 61 words). Result pending.

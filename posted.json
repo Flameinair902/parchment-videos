@@ -870,7 +870,7 @@
       "https://science.nasa.gov/jupiter/facts/"
     ],
     "yt_metrics": {
-      "video_view_count": 2222,
+      "video_view_count": 2223,
       "video_like_count": 29
     }
   },
@@ -942,7 +942,7 @@
       "https://www.esa.int/Science_Exploration/Space_Science/Space_sensations/Close_encounters_with_Mars"
     ],
     "yt_metrics": {
-      "video_view_count": 268,
+      "video_view_count": 271,
       "video_like_count": 1
     }
   },
@@ -966,7 +966,7 @@
       "https://geo.libretexts.org/Courses/American_Meteorological_Society/Introduction_to_Ocean_Sciences_(Segar)/zz%3A_Back_Matter/22%3A_Appendix_2_-_Dimensions_of_Earth_and_Ocean"
     ],
     "yt_metrics": {
-      "video_view_count": 1186,
+      "video_view_count": 1207,
       "video_like_count": 12
     }
   },
@@ -987,6 +987,28 @@
     "sources": [
       "https://ourworldindata.org/grapher/solar-pv-prices",
       "https://www.pewresearch.org/?p=336130"
+    ],
+    "yt_metrics": {
+      "video_view_count": 156,
+      "video_like_count": 1
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "time": "12:45",
+    "style": "cosmic",
+    "topic": "All of Earth's water (USGS) would form a sphere ~1,385 km wide (1.386 billion km³), smaller than the Moon (3,474 km); Earth 12,756 km is ~9x wider; water covers ~71% of the surface",
+    "kind": "size comparison / volume",
+    "hook_type": "contradiction of two familiar things",
+    "title": "All of Earth's water makes a ball smaller than the Moon #Shorts",
+    "video": "v/2026-12-08-1240-earth-water-ball.mp4",
+    "instagram_media_id": null,
+    "youtube_video_id": "yvdwa_xpx-Q",
+    "experiment": "reverse reveal: small surprising object (water ball) first, Moon then Earth last; everything else per Do (spoken question hook, number on title card, statement YT title, 21.2 s, 61 words)",
+    "narration": "How much water does Earth actually have? This ball holds all of it, oceans, ice and rivers. The Moon is two and a half times wider. And this is Earth, the planet we call blue, nine times wider. One point three eight six billion cubic kilometres. So why does Earth look so blue? Spread thin, it covers seventy-one percent of Earth.",
+    "sources": [
+      "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth",
+      "https://www.esa.int/ESA_Multimedia/Images/2021/09/Moon_facts_Size"
     ]
   }
 ]
