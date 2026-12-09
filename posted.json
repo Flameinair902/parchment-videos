@@ -740,8 +740,8 @@
       "media_saved": 0
     },
     "yt_metrics": {
-      "video_view_count": 1140,
-      "video_like_count": 10
+      "video_view_count": 1142,
+      "video_like_count": 11
     }
   },
   {
@@ -870,8 +870,8 @@
       "https://science.nasa.gov/jupiter/facts/"
     ],
     "yt_metrics": {
-      "video_view_count": 2223,
-      "video_like_count": 29
+      "video_view_count": 2224,
+      "video_like_count": 30
     }
   },
   {
@@ -966,7 +966,7 @@
       "https://geo.libretexts.org/Courses/American_Meteorological_Society/Introduction_to_Ocean_Sciences_(Segar)/zz%3A_Back_Matter/22%3A_Appendix_2_-_Dimensions_of_Earth_and_Ocean"
     ],
     "yt_metrics": {
-      "video_view_count": 1207,
+      "video_view_count": 1244,
       "video_like_count": 12
     }
   },
@@ -989,7 +989,7 @@
       "https://www.pewresearch.org/?p=336130"
     ],
     "yt_metrics": {
-      "video_view_count": 156,
+      "video_view_count": 158,
       "video_like_count": 1
     }
   },
@@ -1009,6 +1009,30 @@
     "sources": [
       "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth",
       "https://www.esa.int/ESA_Multimedia/Images/2021/09/Moon_facts_Size"
+    ],
+    "yt_metrics": {
+      "video_view_count": 1039,
+      "video_like_count": 15
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "time": "12:45",
+    "style": "parchment",
+    "topic": "Friendly Floatees: 28,800 bath toys lost from a container ship in the North Pacific (44.7N 178.1E) on 10 Jan 1992; first ones washed up near Sitka, Alaska, 16 Nov 1992, ~3,200 km away; Ebbesmeyer and Ingraham used them to test their ocean-current model",
+    "kind": "science journey",
+    "hook_type": "contradiction of two familiar things",
+    "title": "A bath duck floated / 3,200 KM",
+    "youtube_title": "A bath duck floated 3,200 km across the Pacific #Shorts",
+    "video": "https://flameinair902.github.io/parchment-videos/v/2026-12-09-1238-bath-ducks.mp4",
+    "instagram_media_id": null,
+    "youtube_video_id": "a81aUTVRsyM",
+    "experiment": "Parchment science journey with a familiar drifting object (bath toys) instead of famous-name history (from Watching); spoken question hook, number on title card, statement YT title; 23.0 s, 59 words",
+    "narration": "How far can a bath duck float? January nineteen ninety-two. A storm knocks containers off a ship in the North Pacific. One holds twenty-eight thousand eight hundred bath toys. Ducks, frogs, turtles, drifting east. Ten months later, the first wash up in Alaska, three thousand two hundred kilometres away. Why did scientists care? The ducks helped map the currents.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Friendly_Floatees_spill",
+      "https://www.scientificamerican.com/blog/guest-blog/how-does-a-floating-plastic-duckie-end-up-where-it-does/",
+      "https://uaf.edu/news/archives/news-archives-2010-2021/accidental-and-intentional-plastic-rides-the-ocean.php"
     ]
   }
 ]
