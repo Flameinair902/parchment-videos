@@ -870,7 +870,7 @@
       "https://science.nasa.gov/jupiter/facts/"
     ],
     "yt_metrics": {
-      "video_view_count": 2224,
+      "video_view_count": 2225,
       "video_like_count": 30
     }
   },
@@ -966,7 +966,7 @@
       "https://geo.libretexts.org/Courses/American_Meteorological_Society/Introduction_to_Ocean_Sciences_(Segar)/zz%3A_Back_Matter/22%3A_Appendix_2_-_Dimensions_of_Earth_and_Ocean"
     ],
     "yt_metrics": {
-      "video_view_count": 1244,
+      "video_view_count": 1265,
       "video_like_count": 12
     }
   },
@@ -1011,7 +1011,7 @@
       "https://www.esa.int/ESA_Multimedia/Images/2021/09/Moon_facts_Size"
     ],
     "yt_metrics": {
-      "video_view_count": 1039,
+      "video_view_count": 1036,
       "video_like_count": 15
     }
   },
@@ -1033,6 +1033,30 @@
       "https://en.wikipedia.org/wiki/Friendly_Floatees_spill",
       "https://www.scientificamerican.com/blog/guest-blog/how-does-a-floating-plastic-duckie-end-up-where-it-does/",
       "https://uaf.edu/news/archives/news-archives-2010-2021/accidental-and-intentional-plastic-rides-the-ocean.php"
+    ],
+    "yt_metrics": {
+      "video_view_count": 286,
+      "video_like_count": 2
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "time": "12:44",
+    "style": "cosmic",
+    "topic": "Earth's whole core (~6,970 km wide, radius ~3,485 km) is bigger than Mars (6,779 km); solid inner core 2,440 km (radius ~1,220 km), about as hot as the Sun's surface, a bit smaller than the Moon (3,474 km); Earth 12,742 km is under twice the core's width",
+    "kind": "size comparison / planet interior",
+    "hook_type": "contradiction of two familiar things",
+    "title": "Earth's core is bigger than Mars #Shorts",
+    "video": "v/2026-12-10-1240-core-beats-mars.mp4",
+    "instagram_media_id": null,
+    "youtube_video_id": "YrSF7tk4UQ8",
+    "experiment": "Second test of the cosmic reverse reveal: small surprising object first (inner core), then Moon, Mars, whole core, Earth last; everything else per Do (spoken question hook, statement YT title, title card 'EARTH'S CORE BEATS MARS' with numbers on labels from 1.4 s, 22.0 s, 70 words)",
+    "narration": "How big is the inside of our planet? This is Earth's inner core, solid metal as hot as the Sun's surface. The Moon is barely wider. Now Mars, a whole planet, about twice as wide as the Moon. And this is Earth's entire core. It's bigger than Mars. The whole Earth isn't even twice as wide. So what's really in the middle of our world? A core bigger than Mars.",
+    "sources": [
+      "https://education.nationalgeographic.org/resource/core/",
+      "https://science.nasa.gov/mars/facts/",
+      "https://www.esa.int/ESA_Multimedia/Images/2021/09/Moon_facts_Size",
+      "https://www.smithsonianmag.com/smart-news/the-center-of-the-earth-is-as-hot-as-the-sun-43631207"
     ]
   }
 ]

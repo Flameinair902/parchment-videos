@@ -3,17 +3,16 @@
 Rewritten by every scheduled run after it refreshes the numbers. Rules here steer topic, hook, title, pacing and captions.
 Evidence counts only posts over 20 h old. A rule moves to **Do** or **Avoid** only with at least 2 supporting posts; one-off signals stay under **Watching**.
 
-Last updated: 2026-12-09 12:45 (28 posts with YT views over 20 h; IG posting stopped 2026-11-28, IG metrics kept as history)
+Last updated: 2026-12-10 12:45 (29 posts with YT views over 20 h; IG posting stopped 2026-11-28, IG metrics kept as history)
 
 ## What the numbers say
-- YouTube is the only measure. Leaders: 1,000 Jupiters 2,224, moons vs Mercury 1,789, Sun 400x Moon 1,296, Pluto 1,254, Asia vs Moon 1,244, Proxima 1,142, water ball 1,039 (24 h). YT median 307 (28 posts over 20 h).
-- Top 3 (Jupiters, moons, Sun/Moon): cosmic, familiar bodies, contradiction hook, 21-24 s, statement title with a number. Bottom 3 (trees vs stars 3, Pony Express 6, Mars 6): question title, label title, or 25 s+.
-- Contradiction of two familiar things (18): mean 775. Race/stakes (3): 374. Huge number / price collapse (2): 410. Every other hook type 1 post each, all under 100.
-- Styles (YT mean, last 5): cosmic 1,152 (9 posts), exploded 487, parchment 323, lowpoly 316, data 297.
-- 9 of 10 cosmic posts with a statement title + familiar bodies beat 1,000; flops: question title (Mars 6), unfamiliar star (Sirius/Rigel 7).
-- Spoken question hook: cosmic 4/4 over 1,000 (Jupiters, Proxima, Asia, water ball); outside cosmic 531 (Diomede), 271, 158 (data).
-- Length: 21-24 s mean ~650 vs ~280 for 25 s+.
-- Metricool Free plan: 20 posts a month. Dec used 9 after this run.
+- YouTube is the only measure. Leaders: 1,000 Jupiters 2,225, moons vs Mercury 1,789, Sun 400x Moon 1,296, Asia vs Moon 1,265, Pluto 1,254, Proxima 1,142, water ball 1,036. YT median 288 (29 posts over 20 h).
+- Top 3 (Jupiters, moons, Sun/Moon): cosmic, familiar bodies, contradiction hook, 21-24 s, statement title with a number. Bottom 3 (trees vs stars 3, Pony Express 6, Mars 6): label title, question YT title, or 25 s+.
+- Contradiction of two familiar things (19): mean 751. Huge number / price collapse (2): 410. Race/stakes (3): 374. Every other hook type 1 post each, all under 100.
+- Styles (YT mean, last 5): cosmic 1,131 (9 posts), exploded 487, parchment 322 (bath ducks 286), lowpoly 317, data 298.
+- Spoken question as the first line: mean 769 (9) vs 471 (20) for statement openers.
+- Length: 21-24 s mean ~680 vs ~280 for 25 s+.
+- Metricool Free plan: 20 posts a month. Dec used 10 after this run.
 
 ## Do
 - Put a **concrete number in the hook line, title or first screen**.
@@ -42,8 +41,8 @@ Last updated: 2026-12-09 12:45 (28 posts with YT views over 20 h; IG posting sto
 - Parchment needs a new angle: geography or science journeys (tracked animal, drifting object) rather than famous-name history. Untested on YT.
 - Data on a 'huge number / price collapse' hook: DNA 663, solar 156 (1 hit, 1 miss). Not a rule either way.
 - Data style is weak whatever the subject or hook: Cleopatra 114, bacteria 283, drive to the Sun 271, solar 156. Only DNA (27.8 s, personal 'your DNA' framing) beat median. Next data post: try a 'your/you' framing.
-- Cosmic reverse reveal (small surprising object first, Earth last): water ball 1,039 in 24 h (3.4x median). 1 win; one more to promote.
-- Parchment on a familiar drifting object (bath toys) instead of famous-name history: testing 2026-12-09.
+- Cosmic reverse reveal (small surprising object first, Earth last): water ball 1,036 (3.6x median). Second test 2026-12-10 (Earth's core vs Mars); promote if it beats ~2x median.
+- Parchment science journey on a familiar object (bath ducks 286, 1.0x median) beat parchment famous-name history (170, 135). 1 post; try again on the next parchment run.
 - Likes per 100 views highest on question hooks (Jupiters 1.4) and myth-busts (Pluto 1.4), but Diomede (question) only 0.2; too few posts to act on.
 
 ## Experiment log
@@ -59,4 +58,5 @@ Last updated: 2026-12-09 12:45 (28 posts with YT views over 20 h; IG posting sto
 - 2026-12-06 cosmic / Asia is bigger than the whole Moon (38 vs 44.6 million km²; Mercury 75, Earth's land 149): retest of an area comparison with a statement YT title ('Asia is bigger than the whole Moon'), the only change from the Mars flop; title card 'ASIA BEATS THE MOON' (no number), spoken question hook; 22.0 s, 57 words. Result (24 h): YT 1,186, 12 likes. Win (3.9x median): area comparison is fine; the Mars flop was the question title.
 - 2026-12-07 data / solar panels 490x cheaper ($128/W 1975 to $0.26/W 2024; 400 W panel $51,300 to $104): hook type 'huge number / price collapse' instead of contradiction (only change; spoken question hook, number on cards, statement YT title with number); 21.8 s, 55 words. Result (24 h): YT 156, 1 like. Miss (0.5x median): price-collapse hook did not rescue data; stays in Watching.
 - 2026-12-08 cosmic / all Earth's water = a 1,385 km ball, smaller than the Moon (USGS): reverse reveal, small surprising object first, Moon then Earth last (only change; spoken question hook, number on title card, statement YT title, 21.2 s, 61 words). Result (24 h): YT 1,039, 15 likes. Win (3.4x median); stays in Watching until a second test.
-- 2026-12-09 parchment / 1992 bath-toy spill drifts 3,200 km to Alaska: parchment science journey with a familiar drifting object (from Watching), replacing famous-name history; spoken question hook ('How far can a bath duck float?'), number on title card, statement YT title with number; 23.0 s, 59 words. Result pending.
+- 2026-12-09 parchment / 1992 bath-toy spill drifts 3,200 km to Alaska: parchment science journey with a familiar drifting object (from Watching), replacing famous-name history; spoken question hook ('How far can a bath duck float?'), number on title card, statement YT title with number; 23.0 s, 59 words. Result (24 h): YT 286, 2 likes. Par (1.0x median), but parchment's best since the Tea Race: better than famous-name history (170, 135). Stays in Watching.
+- 2026-12-10 cosmic / Earth's core (6,970 km) is bigger than Mars (6,779 km): second test of the cosmic reverse reveal (inner core 2,440 km first, then Moon, Mars, whole core, Earth last); spoken question hook, statement YT title, title card 'EARTH'S CORE BEATS MARS' (numbers on labels from 1.4 s); 22.0 s, 70 words. Result pending.
