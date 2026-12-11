@@ -580,7 +580,7 @@
       "media_saved": 0
     },
     "yt_metrics": {
-      "video_view_count": 991,
+      "video_view_count": 993,
       "video_like_count": 7
     }
   },
@@ -740,7 +740,7 @@
       "media_saved": 0
     },
     "yt_metrics": {
-      "video_view_count": 1142,
+      "video_view_count": 1143,
       "video_like_count": 11
     }
   },
@@ -966,7 +966,7 @@
       "https://geo.libretexts.org/Courses/American_Meteorological_Society/Introduction_to_Ocean_Sciences_(Segar)/zz%3A_Back_Matter/22%3A_Appendix_2_-_Dimensions_of_Earth_and_Ocean"
     ],
     "yt_metrics": {
-      "video_view_count": 1265,
+      "video_view_count": 1271,
       "video_like_count": 12
     }
   },
@@ -1011,7 +1011,7 @@
       "https://www.esa.int/ESA_Multimedia/Images/2021/09/Moon_facts_Size"
     ],
     "yt_metrics": {
-      "video_view_count": 1036,
+      "video_view_count": 1037,
       "video_like_count": 15
     }
   },
@@ -1035,7 +1035,7 @@
       "https://uaf.edu/news/archives/news-archives-2010-2021/accidental-and-intentional-plastic-rides-the-ocean.php"
     ],
     "yt_metrics": {
-      "video_view_count": 286,
+      "video_view_count": 305,
       "video_like_count": 2
     }
   },
@@ -1057,6 +1057,29 @@
       "https://science.nasa.gov/mars/facts/",
       "https://www.esa.int/ESA_Multimedia/Images/2021/09/Moon_facts_Size",
       "https://www.smithsonianmag.com/smart-news/the-center-of-the-earth-is-as-hot-as-the-sun-43631207"
+    ],
+    "yt_metrics": {
+      "video_view_count": 1067,
+      "video_like_count": 8
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "time": "12:57",
+    "style": "parchment",
+    "topic": "Columbus's 1492 first voyage: expected Japan ~4,500 km west of the Canaries (real ~19,600 km); reached the Bahamas 12 Oct and Cuba 28 Oct, which he took for Japan (Cipangu)",
+    "kind": "famous voyage",
+    "hook_type": "contradiction of two familiar things",
+    "title": "Columbus thought Cuba was Japan #Shorts",
+    "video": "https://flameinair902.github.io/parchment-videos/v/2026-12-11-1245-columbus-cuba-japan.mp4",
+    "instagram_media_id": null,
+    "youtube_video_id": "kWkp_9HiifE",
+    "experiment": "Parchment on a famous misconception flipping two familiar places (Cuba vs Japan) instead of a science journey; counter reveals the real distance (4,500 -> 19,600 km); spoken question hook, number on title card, statement YT title; 21.1 s, 60 words",
+    "narration": "Where did Columbus think he'd landed? He sails west from the Canaries, expecting Japan just four thousand five hundred kilometres away. Thirty-six days later, he lands in the Bahamas. He's sure this is Asia. Two weeks on, he reaches Cuba, and he's certain it's Japan. But there's just one problem. Where was Japan, really? Four times farther than he thought.",
+    "sources": [
+      "https://www.britannica.com/biography/Christopher-Columbus/The-first-voyage",
+      "https://www.worldhistory.org/image/14664/map-of-the-world-according-to-christopher-columbus/",
+      "https://www.britannica.com/topic/European-exploration/The-sea-route-west-to-Cathay"
     ]
   }
 ]
