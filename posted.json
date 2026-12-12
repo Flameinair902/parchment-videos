@@ -1011,7 +1011,7 @@
       "https://www.esa.int/ESA_Multimedia/Images/2021/09/Moon_facts_Size"
     ],
     "yt_metrics": {
-      "video_view_count": 1037,
+      "video_view_count": 1038,
       "video_like_count": 15
     }
   },
@@ -1035,7 +1035,7 @@
       "https://uaf.edu/news/archives/news-archives-2010-2021/accidental-and-intentional-plastic-rides-the-ocean.php"
     ],
     "yt_metrics": {
-      "video_view_count": 305,
+      "video_view_count": 306,
       "video_like_count": 2
     }
   },
@@ -1059,7 +1059,7 @@
       "https://www.smithsonianmag.com/smart-news/the-center-of-the-earth-is-as-hot-as-the-sun-43631207"
     ],
     "yt_metrics": {
-      "video_view_count": 1067,
+      "video_view_count": 1112,
       "video_like_count": 8
     }
   },
@@ -1080,6 +1080,30 @@
       "https://www.britannica.com/biography/Christopher-Columbus/The-first-voyage",
       "https://www.worldhistory.org/image/14664/map-of-the-world-according-to-christopher-columbus/",
       "https://www.britannica.com/topic/European-exploration/The-sea-route-west-to-Cathay"
+    ],
+    "yt_metrics": {
+      "video_view_count": 865,
+      "video_like_count": 8
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "time": "12:54",
+    "style": "lowpoly",
+    "topic": "France's longest land border is with Brazil (French Guiana, an overseas region of France in the EU, ~7,000 km from Paris), longer than France-Spain",
+    "kind": "geography flip / border",
+    "hook_type": "contradiction of two familiar things",
+    "title": "France's Longest / Border: Brazil",
+    "youtube_title": "France's longest border is with Brazil #Shorts",
+    "video": "v/2026-12-12-1249-france-brazil-border.mp4",
+    "instagram_media_id": null,
+    "youtube_video_id": "SgO2FwAUatE",
+    "experiment": "YouTube title as a pure flip with no number ('France's longest border is with Brazil'); everything else per Do (spoken question hook, number on title card, geography flip of two famous countries); 21.7 s, 60 words",
+    "narration": "Which country has France's longest border? Not Spain. Board a plane in Paris and cross the whole Atlantic. You land in French Guiana. It's a full region of France, inside the EU. And its border with Brazil, along a jungle river, beats the one with Spain. Seven thousand kilometres from Paris. So where does France end? Same country. Other continent.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazil%E2%80%93France_border",
+      "https://en.wikipedia.org/wiki/Borders_of_France",
+      "https://www.europarl.europa.eu/factsheets/en/sheet/100/regioes-ultraperifericas"
     ]
   }
 ]

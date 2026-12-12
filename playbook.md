@@ -3,16 +3,16 @@
 Rewritten by every scheduled run after it refreshes the numbers. Rules here steer topic, hook, title, pacing and captions.
 Evidence counts only posts over 20 h old. A rule moves to **Do** or **Avoid** only with at least 2 supporting posts; one-off signals stay under **Watching**.
 
-Last updated: 2026-12-11 12:50 (30 posts with YT views over 20 h; IG posting stopped 2026-11-28, IG metrics kept as history)
+Last updated: 2026-12-12 12:55 (31 posts with YT views over 20 h; IG posting stopped 2026-11-28, IG metrics kept as history)
 
 ## What the numbers say
-- YouTube is the only measure. Leaders: 1,000 Jupiters 2,225, moons vs Mercury 1,789, Sun 400x Moon 1,296, Asia vs Moon 1,271, Pluto 1,254, Proxima 1,143, Earth's core vs Mars 1,067, water ball 1,037. YT median 315 (30 posts over 20 h).
+- YouTube is the only measure. Leaders: 1,000 Jupiters 2,225, moons vs Mercury 1,789, Sun 400x Moon 1,296, Asia vs Moon 1,271, Pluto 1,254, Proxima 1,143, Earth's core vs Mars 1,112, water ball 1,038, pencil 993, carton 874, Columbus 865. YT median 325 (31 posts over 20 h).
 - Top 3 (Jupiters, moons, Sun/Moon): cosmic, familiar bodies, contradiction hook, 21-24 s, statement title with a number or flip. Bottom 3 (trees vs stars 3, Pony Express 6, Mars 6): label title, question YT title, or 25 s+.
-- Contradiction of two familiar things (20): mean ~790. Huge number / price collapse (2): 410. Race/stakes (3): 374. Every other hook type 1 post each, all under 100.
-- Styles (YT mean, last 5): cosmic 1,138 (10 posts), exploded 488, parchment 318 (bath ducks 305), lowpoly 317, data 298.
-- Spoken question as the first line: mean ~800 (10) vs ~470 (20) for statement openers.
-- Length: 21-24 s mean ~700 vs ~280 for 25 s+.
-- Metricool Free plan: 20 posts a month. Dec used 11 after this run.
+- Contradiction of two familiar things (21): mean ~775. Huge number / price collapse (2): 410. Race/stakes (3): 374. Every other hook type 1 post each, all under 100.
+- Styles (YT mean, last 5): cosmic 1,130 (10 posts), exploded 488, parchment 428 (Columbus 865 lifted it), lowpoly 317, data 298.
+- Spoken question as the first line: mean ~810 (11) vs ~470 (20) for statement openers.
+- Length: under 25 s mean ~650 (26) vs ~280 for 25 s+ (5).
+- Metricool Free plan: 20 posts a month. Dec used 12 after this run.
 
 ## Do
 - Put a **concrete number in the hook line, title or first screen**.
@@ -25,7 +25,7 @@ Last updated: 2026-12-11 12:50 (30 posts with YT views over 20 h; IG posting sto
 - Exploded only at under 24 s with a contradiction hook.
 - Myth-bust a familiar name/belief in cosmic or exploded.
 - Lowpoly: draw each route while its line is spoken (sequential routes).
-- Lowpoly: **geography flip between two famous countries/places** (Panama 434, Diomede 531, the two best lowpoly posts). Promoted 2026-12-04.
+- **Geography flip between two famous countries/places** on a map (lowpoly Panama 434, Diomede 531; parchment Columbus Cuba=Japan 865). Widened to parchment 2026-12-12.
 - Cosmic: **reverse reveal** (small surprising object first, Earth last): water ball 1,037, Earth's core 1,067 (both ~3.3x median). Promoted 2026-12-11.
 
 ## Avoid
@@ -39,11 +39,10 @@ Last updated: 2026-12-11 12:50 (30 posts with YT views over 20 h; IG posting sto
 - **YouTube titles phrased as questions** (Mars 6, smoke alarm 9; same area idea with a statement title got 1,186). Added 2026-12-05.
 
 ## Watching (not a rule yet)
-- Parchment needs a new angle: geography or science journeys (tracked animal, drifting object) rather than famous-name history. Untested on YT.
 - Data on a 'huge number / price collapse' hook: DNA 663, solar 156 (1 hit, 1 miss). Not a rule either way.
 - Data style is weak whatever the subject or hook: Cleopatra 114, bacteria 283, drive to the Sun 271, solar 156. Only DNA (27.8 s, personal 'your DNA' framing) beat median. Next data post: try a 'your/you' framing.
-- Parchment on a famous misconception that flips two familiar places (Columbus: Cuba = Japan), with the counter revealing the real number. Tested 2026-12-11.
-- Parchment science journey on a familiar object (bath ducks 305, 1.0x median) beat parchment famous-name history (170, 135). 1 post; try again on the next parchment run.
+- Parchment: a famous misconception about places (Columbus 865, 2.7x median) beat a familiar-object science journey (bath ducks 305). 1 post each; next parchment: another place misconception.
+- YouTube title wording: pure flip with no number (Pluto 1,254, Asia 1,271) vs number in title (Jupiters 2,225, Sun 1,296). Testing 2026-12-12 on lowpoly.
 - Likes per 100 views highest on question hooks (Jupiters 1.4) and myth-busts (Pluto 1.4), but Diomede (question) only 0.2; too few posts to act on.
 
 ## Experiment log
@@ -59,4 +58,5 @@ Last updated: 2026-12-11 12:50 (30 posts with YT views over 20 h; IG posting sto
 - 2026-12-08 cosmic / all Earth's water = a 1,385 km ball (USGS): reverse reveal, first test. YT 1,039. Win (3.4x median).
 - 2026-12-09 parchment / 1992 bath-toy spill drifts 3,200 km to Alaska: parchment science journey with a familiar drifting object (from Watching), replacing famous-name history; spoken question hook ('How far can a bath duck float?'), number on title card, statement YT title with number; 23.0 s, 59 words. Result (24 h): YT 286, 2 likes. Par (1.0x median), but parchment's best since the Tea Race: better than famous-name history (170, 135). Stays in Watching.
 - 2026-12-10 cosmic / Earth's core (6,970 km) is bigger than Mars (6,779 km): second test of the cosmic reverse reveal; spoken question hook, statement YT title; 22.0 s, 70 words. Result (24 h): YT 1,067, 8 likes. Win (3.4x median): reverse reveal promoted to Do.
-- 2026-12-11 parchment / Columbus thought Cuba was Japan (expected 4,500 km, real 19,600 km): parchment on a famous misconception flipping two familiar places (Cuba vs Japan) instead of a science journey; counter reveals the real distance; spoken question hook, number on title card, statement YT title; 21.1 s, 60 words. Result pending.
+- 2026-12-11 parchment / Columbus thought Cuba was Japan (expected 4,500 km, real 19,600 km): parchment on a famous misconception flipping two familiar places (Cuba vs Japan) instead of a science journey; counter reveals the real distance; spoken question hook, number on title card, statement YT title; 21.1 s, 60 words. Result (24 h): YT 865, 8 likes. Win (2.7x median), parchment's best since the Tea Race: geography flip now covers parchment too.
+- 2026-12-12 lowpoly / France's longest border is with Brazil (French Guiana, ~7,000 km from Paris): YT title a pure flip with no number ('France's longest border is with Brazil'); everything else per Do (spoken question hook, number on title card, geography flip, 21.7 s, 60 words). Result pending.
