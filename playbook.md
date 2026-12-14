@@ -3,22 +3,22 @@
 Rewritten by every scheduled run after it refreshes the numbers. Rules here steer topic, hook, title, pacing and captions.
 Evidence counts only posts over 20 h old. A rule moves to **Do** or **Avoid** only with at least 2 supporting posts; one-off signals stay under **Watching**.
 
-Last updated: 2026-12-13 12:45 (32 posts with YT views over 20 h; IG posting stopped 2026-11-28, IG metrics kept as history)
+Last updated: 2026-12-14 12:45 (33 posts with YT views over 20 h; IG posting stopped 2026-11-28, IG metrics kept as history)
 
 ## What the numbers say
-- YouTube is the only measure. Leaders: 1,000 Jupiters 2,227, moons vs Mercury 1,789, Sun 400x Moon 1,297, Asia vs Moon 1,271, Pluto 1,255, Proxima 1,144, Earth's core vs Mars 1,115, water ball 1,039, Columbus 1,009, pencil 994, France-Brazil 887, carton 875. YT median 380 (32 posts over 20 h).
-- Top 3 (Jupiters, moons, Sun/Moon): cosmic, familiar bodies, contradiction hook, 21-24 s, statement title with a number or flip. Bottom 3 (trees vs stars 3, Pony Express 6, Mars 6): label title, question YT title, or 25 s+.
-- Contradiction of two familiar things (22): mean ~790. Huge number / price collapse (2): 410. Race/stakes (3): 374. Every other hook type 1 post each, all under 100.
-- Styles (YT mean, last 5): cosmic 1,132 (10 posts), exploded 488, parchment 457, lowpoly 431 (France 887 lifted it), data 249.
-- Spoken question as the first line: mean ~830 (12) vs ~470 (20) for statement openers.
-- Length: under 25 s mean ~670 (27) vs ~280 for 25 s+ (5).
-- Exploded: both wins (pencil 994, carton 875) were misnamed familiar objects ('lead', 'paper'); both flops (smoke alarm 9, bank card 75) were 27 s+ 'hidden/warning' hooks.
-- Metricool Free plan: 20 posts a month. Dec used 13 after this run.
+- YouTube is the only measure. Leaders: 1,000 Jupiters 2,230, moons vs Mercury 1,789, Sun 400x Moon 1,297, Asia vs Moon 1,272, Pluto 1,255, Proxima 1,145, Earth's core vs Mars 1,115, water ball 1,039, Columbus 1,015, pencil 994, tin can 892, France-Brazil 890, carton 875. YT median 434 (33 posts over 20 h).
+- Top 3 (Jupiters, moons, Sun/Moon): cosmic, familiar bodies, contradiction hook, 21-24 s, statement title with a number or flip. Bottom 3 (trees vs stars 3, Pony Express 6, Mars 7): label title, question YT title, or 25 s+.
+- Contradiction of two familiar things (23): mean ~790. Huge number / price collapse (2): 412. Race/stakes (3): 374. Every other hook type 1 post each, all under 100.
+- Styles (YT mean, last 5): cosmic 1,133 (10 posts), exploded 569, lowpoly 495, parchment 458, data 299.
+- Spoken question as the first line: mean ~840 (13) vs ~470 for statement openers. Now 4 styles (cosmic, lowpoly, parchment, exploded).
+- Length: under 25 s mean ~680 (28) vs ~280 for 25 s+ (5).
+- Exploded: three wins (pencil 994, tin can 892, carton 875) were all misnamed familiar objects; both flops (smoke alarm 9, bank card 75) were 27 s+ 'hidden/warning' hooks.
+- Metricool Free plan: 20 posts a month. Dec used 14 after this run.
 
 ## Do
 - Put a **concrete number in the hook line, title or first screen**.
 - **Contradict or flip two familiar things**: most YT breakouts.
-- **Open with a short spoken question, with the claim + number on the title card** (3/3 above median, cosmic and lowpoly).
+- **Open with a short spoken question, with the claim + number on the title card** (works in cosmic, lowpoly, parchment and exploded: tin can 892 confirmed it 2026-12-14).
 - Cosmic: compare **familiar bodies** (Sun, Moon, Mercury, Earth, Pluto, Jupiter); area comparisons with a familiar place work too (Asia vs Moon 1,186).
 - First visible change within 1 s; hold the twist to 6-9 s.
 - Keep videos **21-24 s** and ~55-65 words.
@@ -43,7 +43,7 @@ Last updated: 2026-12-13 12:45 (32 posts with YT views over 20 h; IG posting sto
 - Data on a 'huge number / price collapse' hook: DNA 663, solar 156 (1 hit, 1 miss). Not a rule either way.
 - Data style is weak whatever the subject or hook: Cleopatra 114, bacteria 283, drive to the Sun 271, solar 156. Only DNA (27.8 s, personal 'your DNA' framing) beat median. Next data post: try a 'your/you' framing.
 - Parchment: a famous misconception about places (Columbus 865, 2.7x median) beat a familiar-object science journey (bath ducks 305). 1 post each; next parchment: another place misconception.
-- Spoken question hook in exploded: untested before 2026-12-13 (both exploded wins used statement openers). Testing on tin can.
+- Take card wording: hard numbers (e.g. two coordinates) vs a short phrase. Testing 2026-12-14 on lowpoly Rome/New York.
 - Likes per 100 views highest on question hooks (Jupiters 1.4) and myth-busts (Pluto 1.4), but Diomede (question) only 0.2; too few posts to act on.
 
 ## Experiment log
@@ -55,4 +55,5 @@ Last updated: 2026-12-13 12:45 (32 posts with YT views over 20 h; IG posting sto
 - 2026-12-10 cosmic / Earth's core (6,970 km) is bigger than Mars (6,779 km): second test of the cosmic reverse reveal; spoken question hook, statement YT title; 22.0 s, 70 words. Result (24 h): YT 1,067, 8 likes. Win (3.4x median): reverse reveal promoted to Do.
 - 2026-12-11 parchment / Columbus thought Cuba was Japan (expected 4,500 km, real 19,600 km): parchment on a famous misconception flipping two familiar places (Cuba vs Japan) instead of a science journey; counter reveals the real distance; spoken question hook, number on title card, statement YT title; 21.1 s, 60 words. Result (24 h): YT 865, 8 likes. Win (2.7x median), parchment's best since the Tea Race: geography flip now covers parchment too.
 - 2026-12-12 lowpoly / France's longest border is with Brazil (French Guiana, ~7,000 km from Paris): YT title a pure flip with no number ('France's longest border is with Brazil'); everything else per Do (spoken question hook, number on title card, geography flip, 21.7 s, 60 words). Result (24 h): YT 887, 4 likes. Win (2.3x median, lowpoly's best): pure-flip title works; moved to Do.
-- 2026-12-13 exploded / a tin can is ~99.5% steel (tin coat 2.8-11.2 g/m², ~0.4-1.5 µm, far thinner than a hair): first spoken question hook in exploded ('Is your tin can really made of tin?'), claim + number on title card; misnamed-object myth-bust like pencil/carton; statement YT title with number; 21.6 s, 70 words. Result pending.
+- 2026-12-13 exploded / a tin can is ~99.5% steel (tin coat 2.8-11.2 g/m², ~0.4-1.5 µm, far thinner than a hair): first spoken question hook in exploded ('Is your tin can really made of tin?'), claim + number on title card; misnamed-object myth-bust like pencil/carton; statement YT title with number; 21.6 s, 70 words. Result (24 h): YT 892, 1 like. Win (2.1x median): question hook confirmed in exploded, folded into Do.
+- 2026-12-14 lowpoly / Rome (41.9°N) is ~130 km further north than New York (40.7°N): geography flip with spoken question hook, claim + coordinates on title card, pure-flip statement YT title, 21.2 s, 59 words. Experiment: the take card is two hard numbers (coordinates) instead of a phrase. Result pending.

@@ -740,7 +740,7 @@
    "media_saved": 0
   },
   "yt_metrics": {
-   "video_view_count": 1144,
+   "video_view_count": 1145,
    "video_like_count": 11
   }
  },
@@ -845,7 +845,7 @@
    "https://airandspace.si.edu/explore/stories/charles-lindbergh"
   ],
   "yt_metrics": {
-   "video_view_count": 135,
+   "video_view_count": 136,
    "video_like_count": 0
   }
  },
@@ -870,7 +870,7 @@
    "https://science.nasa.gov/jupiter/facts/"
   ],
   "yt_metrics": {
-   "video_view_count": 2227,
+   "video_view_count": 2230,
    "video_like_count": 30
   }
  },
@@ -893,7 +893,7 @@
    "https://www.britannica.com/place/Diomede-Islands"
   ],
   "yt_metrics": {
-   "video_view_count": 531,
+   "video_view_count": 534,
    "video_like_count": 1
   }
  },
@@ -917,7 +917,7 @@
    "https://www.britannica.com/summary/Earth"
   ],
   "yt_metrics": {
-   "video_view_count": 6,
+   "video_view_count": 7,
    "video_like_count": 0
   }
  },
@@ -942,7 +942,7 @@
    "https://www.esa.int/Science_Exploration/Space_Science/Space_sensations/Close_encounters_with_Mars"
   ],
   "yt_metrics": {
-   "video_view_count": 271,
+   "video_view_count": 273,
    "video_like_count": 1
   }
  },
@@ -966,7 +966,7 @@
    "https://geo.libretexts.org/Courses/American_Meteorological_Society/Introduction_to_Ocean_Sciences_(Segar)/zz%3A_Back_Matter/22%3A_Appendix_2_-_Dimensions_of_Earth_and_Ocean"
   ],
   "yt_metrics": {
-   "video_view_count": 1271,
+   "video_view_count": 1272,
    "video_like_count": 12
   }
  },
@@ -989,7 +989,7 @@
    "https://www.pewresearch.org/?p=336130"
   ],
   "yt_metrics": {
-   "video_view_count": 158,
+   "video_view_count": 160,
    "video_like_count": 1
   }
  },
@@ -1082,7 +1082,7 @@
    "https://www.britannica.com/topic/European-exploration/The-sea-route-west-to-Cathay"
   ],
   "yt_metrics": {
-   "video_view_count": 1009,
+   "video_view_count": 1015,
    "video_like_count": 8
   }
  },
@@ -1106,7 +1106,7 @@
    "https://www.europarl.europa.eu/factsheets/en/sheet/100/regioes-ultraperifericas"
   ],
   "yt_metrics": {
-   "video_view_count": 887,
+   "video_view_count": 890,
    "video_like_count": 4
   }
  },
@@ -1129,6 +1129,31 @@
    "https://www.fao.org/4/j2262e/j2262e23.htm",
    "https://www.nipponsteel.com/product/catalog_download/pdf/C003en.pdf",
    "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=106856"
+  ],
+  "yt_metrics": {
+   "video_view_count": 892,
+   "video_like_count": 1
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "time": "12:46",
+  "style": "lowpoly",
+  "topic": "Rome (41.9°N) is ~130 km further north than New York City (40.7°N); due east from New York along 40.7°N reaches Portugal and passes close to Madrid (40.4°N), with Rome above the line",
+  "kind": "geography flip",
+  "hook_type": "contradiction of two familiar things",
+  "title": "Rome is north / of New York",
+  "youtube_title": "Rome is further north than New York #Shorts",
+  "video": "https://flameinair902.github.io/parchment-videos/v/2026-12-14-1241-rome-north-of-new-york.mp4",
+  "instagram_media_id": null,
+  "youtube_video_id": "bIghd1RNlqM",
+  "experiment": "Take card is two hard numbers (Rome 41.9°N / New York 40.7°N) instead of a phrase; everything else per Do (spoken question hook, claim + coordinates on title card, geography flip, pure-flip statement YT title, 21.2 s, 59 words)",
+  "narration": "Is Rome north or south of New York? Trace New York's latitude due east, across the Atlantic. You land in Portugal, then cross Spain, close to Madrid. And Rome? It's not on the line. It's above it. About one hundred and thirty kilometres further north. Feels wrong, doesn't it? Rome, forty-one point nine north. New York, forty point seven.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rome",
+   "https://en.wikipedia.org/wiki/New_York_City",
+   "https://en.wikipedia.org/wiki/Madrid",
+   "https://www.worldatlas.com/geography/how-far-north-most-of-europe-actually-sits-compared-to-the-us.html"
   ]
  }
 ]
