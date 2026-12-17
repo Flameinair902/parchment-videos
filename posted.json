@@ -1193,5 +1193,25 @@
       "https://imagine.gsfc.nasa.gov/science/objects/pulsars1.html",
       "https://science.nasa.gov/universe/whats-inside-a-dead-star"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "time": "12:44",
+    "style": "parchment",
+    "topic": "Reno, Nevada (119.8°W) is over 130 km further west than Los Angeles (118.2°W); US 395 runs north from LA through the Owens Valley along the eastern Sierra Nevada, and even Nevada's capital Carson City (1.57° west of LA) is west of LA",
+    "kind": "geography flip / road trip",
+    "hook_type": "contradiction of two familiar things",
+    "title": "Reno is further west than / Los Angeles",
+    "youtube_title": "Reno is further west than Los Angeles #Shorts",
+    "video": "v/2026-12-17-1240-reno-west-of-la.mp4",
+    "instagram_media_id": null,
+    "youtube_video_id": "Uiq9Sv7Lclc",
+    "experiment": "Second parchment place misconception (from Watching), told as a land road trip (US 395) rather than a voyage; everything else per Do (spoken question hook, coordinates on title card, pure-flip statement YT title, number + phrase take card, 23.0 s, 59 words)",
+    "narration": "Is Reno east or west of Los Angeles? Start in Los Angeles, on the Pacific coast. Drive north up Highway three ninety-five, along the Sierra Nevada mountains. Cross into Nevada. Even its capital, Carson City, is west of LA. Then Reno, a desert city far inland. Surely that's east of LA? Over one hundred and thirty kilometres further west.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reno,_Nevada",
+      "https://thenevadaindependent.com/article/are-there-6-state-capitals-west-of-los-angeles",
+      "https://en.wikipedia.org/wiki/U.S._Route_395_in_California"
+    ]
   }
 ]

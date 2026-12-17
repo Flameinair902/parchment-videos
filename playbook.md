@@ -3,7 +3,7 @@
 Rewritten by every scheduled run after it refreshes the numbers. Rules here steer topic, hook, title, pacing and captions.
 Evidence counts only posts over 20 h old. A rule moves to **Do** or **Avoid** only with at least 2 supporting posts; one-off signals stay under **Watching**.
 
-Last updated: 2026-12-16 12:45 (no refresh again: Windsor reads still paused on its Free plan, 2 accounts connected vs 1 allowed; figures below are as of 2026-12-14, 33 posts over 20 h)
+Last updated: 2026-12-17 12:45 (no refresh again: Windsor reads still paused on its Free plan, 2 accounts connected vs 1 allowed; figures below are as of 2026-12-14, 33 posts over 20 h)
 
 ## What the numbers say
 - YouTube is the only measure. Leaders: 1,000 Jupiters 2,230, moons vs Mercury 1,789, Sun 400x Moon 1,297, Asia vs Moon 1,272, Pluto 1,255, Proxima 1,145, Earth's core vs Mars 1,115, water ball 1,039, Columbus 1,015, pencil 994, tin can 892, France-Brazil 890, carton 875. YT median 434 (33 posts over 20 h).
@@ -13,7 +13,7 @@ Last updated: 2026-12-16 12:45 (no refresh again: Windsor reads still paused on 
 - Spoken question as the first line: mean ~840 (13) vs ~470 for statement openers. Now 4 styles (cosmic, lowpoly, parchment, exploded).
 - Length: under 25 s mean ~680 (28) vs ~280 for 25 s+ (5).
 - Exploded: three wins (pencil 994, tin can 892, carton 875) were all misnamed familiar objects; both flops (smoke alarm 9, bank card 75) were 27 s+ 'hidden/warning' hooks.
-- Metricool Free plan: 20 posts a month. Dec used 16 after the 2026-12-16 run.
+- Metricool Free plan: 20 posts a month. Dec used 17 after the 2026-12-17 run.
 
 ## Do
 - Put a **concrete number in the hook line, title or first screen**.
@@ -42,7 +42,7 @@ Last updated: 2026-12-16 12:45 (no refresh again: Windsor reads still paused on 
 ## Watching (not a rule yet)
 - Data on a 'huge number / price collapse' hook: DNA 663, solar 156 (1 hit, 1 miss). Not a rule either way.
 - Data style is weak whatever the subject or hook: Cleopatra 114, bacteria 283, drive to the Sun 271, solar 156. Only DNA (27.8 s, personal 'your DNA' framing) beat median. Next data post: try a 'your/you' framing.
-- Parchment: a famous misconception about places (Columbus 865, 2.7x median) beat a familiar-object science journey (bath ducks 305). 1 post each; next parchment: another place misconception.
+- Parchment: a famous misconception about places (Columbus 865, 2.7x median) beat a familiar-object science journey (bath ducks 305). 1 post each; second test 2026-12-17 (Reno west of LA, pending).
 - Take card wording: hard numbers (e.g. two coordinates) vs a short phrase. Testing on lowpoly Rome/New York (2026-12-14), exploded penny (2026-12-15) and cosmic neutron star (2026-12-16); all pending until Windsor reads resume.
 - Cosmic with an exotic-but-half-known object (neutron star) as the reverse-reveal subject, against familiar Moon and Earth: first test 2026-12-16.
 - Likes per 100 views highest on question hooks (Jupiters 1.4) and myth-busts (Pluto 1.4), but Diomede (question) only 0.2; too few posts to act on.
@@ -60,3 +60,4 @@ Last updated: 2026-12-16 12:45 (no refresh again: Windsor reads still paused on 
 - 2026-12-14 lowpoly / Rome (41.9°N) is ~130 km further north than New York (40.7°N): geography flip with spoken question hook, claim + coordinates on title card, pure-flip statement YT title, 21.2 s, 59 words. Experiment: the take card is two hard numbers (coordinates) instead of a phrase. Result pending (no metrics on 2026-12-15: Windsor paused).
 - 2026-12-15 exploded / US 'copper' penny is 97.5% zinc, 2.5% copper (copper-plated zinc since 1982; US Mint specs): misnamed-object myth-bust, spoken question hook ('Is your copper penny really copper?'), claim + number on title card, statement YT title with number, 21.1 s, 63 words. Experiment: take card is two hard numbers ('97.5% zinc. / 2.5% copper.') instead of number + phrase (tin can: '99.5% steel. Barely any tin.'). Result pending.
 - 2026-12-16 cosmic / a neutron star (~20 km, more mass than the Sun, ~1.4 Suns; sugar cube ~1 billion tonnes; NASA) vs Moon (170x wider) and Earth (600x): reverse reveal, spoken question hook ('How small can a star get?'), claim + number on title card, statement YT title with number, 21.7 s, 64 words. Experiment: third test of the hard-number take card ('20 km wide. / 1.4 Suns of mass.'). Result pending.
+- 2026-12-17 parchment / Reno (119.8°W) is over 130 km further west than Los Angeles (118.2°W); road trip up US 395, Carson City also west of LA: geography flip on a parchment road trip, spoken question hook ('Is Reno east or west of Los Angeles?'), claim + coordinates on title card, pure-flip statement YT title, number + phrase take card ('Over 130 km / further west.'), 23.0 s, 59 words. Experiment: second parchment place misconception (Watching), now as a land road trip rather than a voyage. Result pending.
