@@ -1213,5 +1213,24 @@
       "https://thenevadaindependent.com/article/are-there-6-state-capitals-west-of-los-angeles",
       "https://en.wikipedia.org/wiki/U.S._Route_395_in_California"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "time": "12:46",
+    "style": "cosmic",
+    "topic": "Saturn's main rings span ~273,500 km (about 21 Earths, most of the way to the Moon) yet are typically only ~10 m thick (NASA); Saturn 120,500 km = 9.5 Earths",
+    "kind": "size comparison / width vs thickness",
+    "hook_type": "contradiction within one familiar body",
+    "title": "Saturn's rings are 21 Earths wide but only 10 m thick #Shorts",
+    "video": "v/2026-12-18-1240-saturn-rings-thin.mp4",
+    "instagram_media_id": null,
+    "youtube_video_id": "MPA4erHBN2o",
+    "experiment": "Cosmic contradiction inside ONE familiar body (ring width vs thickness) instead of comparing two bodies; everything else per Do (spoken question hook, numbers on title card, statement YT title with number, 22.3 s, 66 words)",
+    "narration": "How thick are Saturn's rings? Here's Earth, almost thirteen thousand kilometres wide, with our Moon beside it. Saturn is nine and a half Earths wide. But its main rings, made of ice, reach much further out. Edge to edge, twenty-one Earths would fit across them. That's most of the way to our Moon. So how thick is that sheet of ice? Only about ten metres thick.",
+    "sources": [
+      "https://science.nasa.gov/saturn/facts",
+      "https://pds-rings.seti.org/saturn/saturn_rings_table.html",
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    ]
   }
 ]
