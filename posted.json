@@ -1232,5 +1232,24 @@
       "https://pds-rings.seti.org/saturn/saturn_rings_table.html",
       "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "time": "12:54",
+    "style": "lowpoly",
+    "topic": "Maine, not Florida, is the closest US state to Africa: Quoddy Head to El Beddouza, Morocco ~5,080 km vs ~6,400 km for Florida's shortest crossing (to Western Sahara; WGS84 geodesics), ~1,300 km closer",
+    "kind": "geography flip / distance",
+    "hook_type": "contradiction of two familiar things",
+    "title": "Closer to Africa: / Maine, not Florida",
+    "youtube_title": "Maine is closer to Africa than Florida is #Shorts",
+    "video": "v/2026-12-21-1249-maine-closest-to-africa.mp4",
+    "instagram_media_id": null,
+    "youtube_video_id": "yfG1X8ZXqQU",
+    "experiment": "Geography flip by DISTANCE to a third place (which of two states is closer to Africa) instead of a latitude/longitude direction flip, with a guess-the-state quiz question; everything else per Do (spoken question hook, claim + numbers on title card, pure-flip statement YT title, number + phrase take card, 23.2 s, 64 words)",
+    "narration": "Which US state is closest to Africa? Florida looks like the obvious guess. But that crossing is six thousand four hundred kilometres. Now follow the coast north. It keeps leaning east, all the way to Maine. From Maine's eastern tip, aim straight for Morocco. That's just five thousand one hundred kilometres. So how much closer is it? About thirteen hundred kilometres closer than Florida.",
+    "sources": [
+      "https://www.sciencealert.com/which-us-state-is-closest-to-africa",
+      "https://blogs.sas.com/content/graphicallyspeaking/2021/05/20/myth-busting-maine-is-closest-us-state-to-africa/"
+    ]
   }
 ]

@@ -3,7 +3,7 @@
 Rewritten by every scheduled run after it refreshes the numbers. Rules here steer topic, hook, title, pacing and captions.
 Evidence counts only posts over 20 h old. A rule moves to **Do** or **Avoid** only with at least 2 supporting posts; one-off signals stay under **Watching**.
 
-Last updated: 2026-12-18 12:45 (no refresh again: Windsor reads still paused on its Free plan, 2 accounts connected vs 1 allowed; figures below are as of 2026-12-14, 33 posts over 20 h)
+Last updated: 2026-12-21 12:55 (no refresh again: Windsor reads still paused on its Free plan, 2 accounts connected vs 1 allowed; Metricool's analytics hold no per-video numbers either; figures below are as of 2026-12-14, 33 posts over 20 h)
 
 ## What the numbers say
 - YouTube is the only measure. Leaders: 1,000 Jupiters 2,230, moons vs Mercury 1,789, Sun 400x Moon 1,297, Asia vs Moon 1,272, Pluto 1,255, Proxima 1,145, Earth's core vs Mars 1,115, water ball 1,039, Columbus 1,015, pencil 994, tin can 892, France-Brazil 890, carton 875. YT median 434 (33 posts over 20 h).
@@ -13,7 +13,7 @@ Last updated: 2026-12-18 12:45 (no refresh again: Windsor reads still paused on 
 - Spoken question as the first line: mean ~840 (13) vs ~470 for statement openers. Now 4 styles (cosmic, lowpoly, parchment, exploded).
 - Length: under 25 s mean ~680 (28) vs ~280 for 25 s+ (5).
 - Exploded: three wins (pencil 994, tin can 892, carton 875) were all misnamed familiar objects; both flops (smoke alarm 9, bank card 75) were 27 s+ 'hidden/warning' hooks.
-- Metricool Free plan: 20 posts a month. Dec used 18 after the 2026-12-18 run.
+- Metricool Free plan: 20 posts a month. Dec used 19 after the 2026-12-21 run.
 
 ## Do
 - Put a **concrete number in the hook line, title or first screen**.
@@ -46,6 +46,7 @@ Last updated: 2026-12-18 12:45 (no refresh again: Windsor reads still paused on 
 - Take card wording: hard numbers (e.g. two coordinates) vs a short phrase. Testing on lowpoly Rome/New York (2026-12-14), exploded penny (2026-12-15) and cosmic neutron star (2026-12-16); all pending until Windsor reads resume.
 - Cosmic with an exotic-but-half-known object (neutron star) as the reverse-reveal subject, against familiar Moon and Earth: first test 2026-12-16.
 - Cosmic contradiction inside ONE familiar body (Saturn's rings: 21 Earths wide, ~10 m thick) instead of comparing two bodies: first test 2026-12-18.
+- Geography flip by distance to a third place (Maine vs Florida to Africa) instead of a north/south/east/west flip: first test 2026-12-21.
 - Likes per 100 views highest on question hooks (Jupiters 1.4) and myth-busts (Pluto 1.4), but Diomede (question) only 0.2; too few posts to act on.
 
 ## Experiment log
@@ -58,3 +59,4 @@ Last updated: 2026-12-18 12:45 (no refresh again: Windsor reads still paused on 
 - 2026-12-16 cosmic / a neutron star (~20 km, more mass than the Sun, ~1.4 Suns; sugar cube ~1 billion tonnes; NASA) vs Moon (170x wider) and Earth (600x): reverse reveal, spoken question hook ('How small can a star get?'), claim + number on title card, statement YT title with number, 21.7 s, 64 words. Experiment: third test of the hard-number take card ('20 km wide. / 1.4 Suns of mass.'). Result pending.
 - 2026-12-17 parchment / Reno (119.8°W) is over 130 km further west than Los Angeles (118.2°W); road trip up US 395, Carson City also west of LA: geography flip on a parchment road trip, spoken question hook ('Is Reno east or west of Los Angeles?'), claim + coordinates on title card, pure-flip statement YT title, number + phrase take card ('Over 130 km / further west.'), 23.0 s, 59 words. Experiment: second parchment place misconception (Watching), now as a land road trip rather than a voyage. Result pending.
 - 2026-12-18 cosmic / Saturn's main rings ~273,500 km across (21 Earths) but typically ~10 m thick (NASA): spoken question hook ('How thick are Saturn's rings?'), claim + numbers on title card, statement YT title with number, take card number + phrase, 22.3 s, 66 words. Experiment: contradiction within one familiar body (width vs thickness) rather than two bodies. Result pending.
+- 2026-12-21 lowpoly / Maine, not Florida, is the closest US state to Africa (~5,100 vs ~6,400 km): quiz question hook ('Which US state is closest to Africa?'), claim + numbers on title card, pure-flip statement YT title, take card number + phrase, 23.2 s, 64 words. Experiment: geography flip by distance rather than direction. Map land built from real coastlines. Result pending.
