@@ -1,0 +1,220 @@
+{
+ "title": "8 billion",
+ "source": "UN World Population Prospects 2022",
+ "hook": {
+  "tag": "World population",
+  "value": 8000000000,
+  "sub": "people. We crossed it in November 2022."
+ },
+ "line": {
+  "tag": "World population",
+  "title": [
+   "How we got to 8 billion"
+  ],
+  "x": [
+   1800,
+   2025
+  ],
+  "y": [
+   0,
+   8.5
+  ],
+  "yTicks": [
+   2,
+   4,
+   6,
+   8
+  ],
+  "yFmt": "{v}B",
+  "xTicks": [
+   1800,
+   1900,
+   2000
+  ],
+  "points": [
+   [
+    1800,
+    0.98
+   ],
+   [
+    1804,
+    1.0
+   ],
+   [
+    1850,
+    1.26
+   ],
+   [
+    1900,
+    1.6
+   ],
+   [
+    1927,
+    2
+   ],
+   [
+    1950,
+    2.5
+   ],
+   [
+    1960,
+    3
+   ],
+   [
+    1974,
+    4
+   ],
+   [
+    1987,
+    5
+   ],
+   [
+    1999,
+    6
+   ],
+   [
+    2011,
+    7
+   ],
+   [
+    2022,
+    8
+   ]
+  ],
+  "milestones": [
+   {
+    "x": 1804,
+    "label": "1B · 1804",
+    "side": -1
+   },
+   {
+    "x": 1927,
+    "label": "2B · 1927"
+   },
+   {
+    "x": 1960
+   },
+   {
+    "x": 1974
+   },
+   {
+    "x": 1987
+   },
+   {
+    "x": 1999
+   },
+   {
+    "x": 2011
+   },
+   {
+    "x": 2022,
+    "label": "8B · 2022"
+   }
+  ],
+  "span": [
+   1927,
+   2022
+  ],
+  "note": {
+   "big": "+6 billion",
+   "small": "in just 95 years"
+  }
+ },
+ "bars": {
+  "tag": "Each new billion",
+  "title": [
+   "Years to add",
+   "each billion"
+  ],
+  "items": [
+   {
+    "label": "2B",
+    "value": 123
+   },
+   {
+    "label": "3B",
+    "value": 33
+   },
+   {
+    "label": "4B",
+    "value": 14
+   },
+   {
+    "label": "5B",
+    "value": 13
+   },
+   {
+    "label": "6B",
+    "value": 12
+   },
+   {
+    "label": "7B",
+    "value": 12
+   },
+   {
+    "label": "8B",
+    "value": 11
+   }
+  ],
+  "key": 6,
+  "keyNote": "the 8th billion took 11 years"
+ },
+ "cmp": {
+  "a": {
+   "label": "1B → 2B",
+   "value": 123,
+   "unit": "years"
+  },
+  "b": {
+   "label": "7B → 8B",
+   "value": 11,
+   "unit": "years"
+  },
+  "mult": "11×",
+  "sub": "faster"
+ },
+ "take": {
+  "line1": "The fastest growth",
+  "line2": "is behind us.",
+  "pillFrom": 1,
+  "note": "Growth peaked in the 1960s at about 2% a year."
+ },
+ "vo": [
+  {
+   "at": "title",
+   "text": "Eight billion people. Here's how fast that happened.",
+   "caption": "8 billion people. Here's how fast that happened."
+  },
+  {
+   "at": "line",
+   "text": "It took all of human history to reach one billion."
+  },
+  {
+   "at": "span",
+   "text": "Then six billion more, in under a century."
+  },
+  {
+   "at": "bars",
+   "text": "Look at the years each new billion took."
+  },
+  {
+   "at": "ring",
+   "text": "The eighth took just eleven years.",
+   "caption": "The eighth took just 11 years."
+  },
+  {
+   "at": "cmp",
+   "text": "From one hundred and twenty-three years, down to eleven.",
+   "caption": "From 123 years, down to 11."
+  },
+  {
+   "at": "mult",
+   "text": "Eleven times faster.",
+   "caption": "11 times faster."
+  },
+  {
+   "at": "take",
+   "text": "But the fastest growth is behind us."
+  }
+ ]
+}

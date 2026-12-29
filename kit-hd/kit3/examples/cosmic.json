@@ -1,0 +1,21 @@
+{
+  "title1": "HOW BIG IS",
+  "title2": "THE SUN?",
+  "bodies": [
+    {"name": "Earth", "size": "12,742 km", "r": 1, "paint": "earth"},
+    {"name": "Moon", "size": "3,474 km", "r": 0.273, "paint": "moon", "left": true},
+    {"name": "Jupiter", "size": "139,820 km", "r": 10.97, "paint": "gas", "spot": "#b5543a"},
+    {"name": "Sun", "size": "1,391,400 km", "r": 109.2, "paint": "sun"}
+  ],
+  "counter": {"to": 1300000, "line": "Earths fit inside the Sun"},
+  "take": {"line1": "And it's an", "line2": "average star."},
+  "voice": "af_heart", "speed": 1.05,
+  "vo": [
+    {"at": "title", "text": "This is Earth. Now watch how small it gets."},
+    {"at": "body1", "text": "Our Moon is about a quarter as wide."},
+    {"at": "body2", "text": "Jupiter is eleven Earths across.", "caption": "Jupiter is 11 Earths across."},
+    {"at": "body3", "text": "And then there is the Sun."},
+    {"at": "count", "text": "About one point three million Earths would fit inside it.", "caption": "About 1.3 million Earths would fit inside it."},
+    {"at": "take", "text": "And it's an average star."}
+  ]
+}

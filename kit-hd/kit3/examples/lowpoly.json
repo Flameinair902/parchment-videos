@@ -1,0 +1,23 @@
+{
+  "title1": "Why Rome",
+  "title2": "Built Roads",
+  "date": "312 BC · Via Appia",
+  "land": {"preset": "hills"},
+  "places": [{"id": "rome", "name": "Roma", "x": 0.4, "z": 3.6}],
+  "routes": [
+    {"pts": ["rome", [-1.6, 0.8], [-3.4, -2.5], [-5.5, -6]], "march": true, "chip": "Legion · 30 km a day"},
+    {"pts": ["rome", [2.2, 1.4], [4.5, -1.0], [6.5, -4.5]], "branch": true},
+    {"pts": ["rome", [0.8, -0.8], [0.2, -4.5], [0.6, -9]], "branch": true},
+    {"pts": ["rome", [-2.5, 4.4], [-5.5, 3.5], [-8.5, 4.2]], "branch": true}
+  ],
+  "counter": {"to": 80000, "unit": "km", "line": "of paved road at its peak"},
+  "take": {"line1": "Roads moved armies.", "line2": "Armies held land."},
+  "vo": [
+    {"at": "title", "text": "Rome's real weapon was the road."},
+    {"at": "route0", "text": "In 312 BC, the Via Appia heads south."},
+    {"at": "march0", "text": "Legions march thirty kilometres a day on it.", "caption": "Legions march 30 km a day on it."},
+    {"at": "route1", "text": "Then the roads branch out everywhere."},
+    {"at": "count", "text": "Eighty thousand kilometres of paved road.", "caption": "80,000 km of paved road."},
+    {"at": "take", "text": "Roads moved armies. Armies held land."}
+  ]
+}

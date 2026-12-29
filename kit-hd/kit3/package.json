@@ -1,0 +1,2 @@
+{ "name": "reel-styles-kit", "private": true, "version": "3.0.0",
+  "dependencies": { "puppeteer-core": "^24.0.0", "three": "0.128.0" } }

@@ -1,0 +1,2 @@
+{ "name": "parchment-map-kit", "private": true, "version": "1.0.0",
+  "dependencies": { "puppeteer-core": "^24.0.0" } }
