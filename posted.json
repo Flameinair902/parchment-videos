@@ -1272,5 +1272,24 @@
    "https://www.kitco.com/news/article/2024-07-26/paris-olympics-gold-medals-contain-only-six-grams-gold",
    "https://en.wikipedia.org/wiki/Gold_medal"
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "time": "12:47",
+  "style": "cosmic",
+  "topic": "Saturn (120,536 km, ~9.45 Earths wide; ~764 Earths by volume; 95 Earth masses) is mostly hydrogen and helium with mean density 0.687 g/cm3, the only planet less dense than water, so it would float in a big enough bathtub",
+  "kind": "size comparison / density property",
+  "hook_type": "contradiction within one familiar body",
+  "title": "Saturn is 764 Earths big, yet it would float #Shorts",
+  "video": "v/2027-01-01-1242-saturn-floats.mp4",
+  "instagram_media_id": null,
+  "youtube_video_id": "V8Ulksdg0r0",
+  "experiment": "cosmic twist is a property (density / floating) rather than a size ratio",
+  "narration": "Could a whole planet float in a bathtub? Start with Earth, almost thirteen thousand kilometres wide. Our Moon is only about a quarter of that. Now Saturn: more than nine Earths across, and ninety-five times heavier than our world. About seven hundred sixty-four Earths would fit inside it. So how could something this big float? It's mostly gas, less dense than water.",
+  "sources": [
+   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html",
+   "https://science.nasa.gov/saturn/facts",
+   "https://www.skyatnightmagazine.com/space-science/saturn-could-float-on-water"
+  ]
  }
 ]

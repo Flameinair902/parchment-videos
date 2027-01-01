@@ -3,7 +3,7 @@
 Rewritten by every scheduled run after it refreshes the numbers. Rules here steer topic, hook, title, pacing and captions.
 Evidence counts only posts over 20 h old. A rule moves to **Do** or **Avoid** only with at least 2 supporting posts; one-off signals stay under **Watching**.
 
-Last updated: 2026-12-22 12:50 (no refresh again: Windsor reads still paused on its Free plan, 2 accounts connected vs 1 allowed; Metricool's analytics hold no per-video numbers either; figures below are as of 2026-12-14, 33 posts over 20 h)
+Last updated: 2027-01-01 12:50 (no refresh: Windsor reads still paused on its Free plan, 2 accounts connected vs 1 allowed; figures below are as of 2026-12-14, 33 posts over 20 h; 7 Shorts from 2026-12-14..22 still unmeasured)
 
 ## What the numbers say
 - YouTube is the only measure. Leaders: 1,000 Jupiters 2,230, moons vs Mercury 1,789, Sun 400x Moon 1,297, Asia vs Moon 1,272, Pluto 1,255, Proxima 1,145, Earth's core vs Mars 1,115, water ball 1,039, Columbus 1,015, pencil 994, tin can 892, France-Brazil 890, carton 875. YT median 434 (33 posts over 20 h).
@@ -13,7 +13,7 @@ Last updated: 2026-12-22 12:50 (no refresh again: Windsor reads still paused on 
 - Spoken question as the first line: mean ~840 (13) vs ~470 for statement openers. Now 4 styles (cosmic, lowpoly, parchment, exploded).
 - Length: under 25 s mean ~680 (28) vs ~280 for 25 s+ (5).
 - Exploded: three wins (pencil 994, tin can 892, carton 875) were all misnamed familiar objects; both flops (smoke alarm 9, bank card 75) were 27 s+ 'hidden/warning' hooks.
-- Metricool Free plan: 20 posts a month. Dec quota used up (20/20) after the 2026-12-22 run; next post 2027-01-01.
+- Metricool Free plan: 20 posts a month. Jan 2027 quota reset; 1/20 used after the 2027-01-01 run.
 
 ## Do
 - Put a **concrete number in the hook line, title or first screen**.
@@ -48,6 +48,7 @@ Last updated: 2026-12-22 12:50 (no refresh again: Windsor reads still paused on 
 - Cosmic contradiction inside ONE familiar body (Saturn's rings: 21 Earths wide, ~10 m thick) instead of comparing two bodies: first test 2026-12-18.
 - Geography flip by distance to a third place (Maine vs Florida to Africa) instead of a north/south/east/west flip: first test 2026-12-21.
 - Exploded misnamed-object format on a famous non-household object (Olympic gold medal): first test 2026-12-22.
+- Cosmic twist that is a **property, not a size** (Saturn: 764 Earths big yet less dense than water): first test 2027-01-01.
 - Likes per 100 views highest on question hooks (Jupiters 1.4) and myth-busts (Pluto 1.4), but Diomede (question) only 0.2; too few posts to act on.
 
 ## Experiment log
@@ -58,3 +59,4 @@ Last updated: 2026-12-22 12:50 (no refresh again: Windsor reads still paused on 
 - 2026-12-14..18 (all pending, Windsor paused): Rome north of New York (lowpoly, coordinate take card); copper penny 97.5% zinc (exploded, hard-number take card); neutron star vs Moon/Earth (cosmic, hard-number take card); Reno west of LA (parchment place misconception, road trip); Saturn's rings 21 Earths wide, ~10 m thick (cosmic, contradiction within one body). All 21-23 s, question hooks, statement YT titles.
 - 2026-12-21 lowpoly / Maine, not Florida, is the closest US state to Africa (~5,100 vs ~6,400 km): quiz question hook ('Which US state is closest to Africa?'), claim + numbers on title card, pure-flip statement YT title, take card number + phrase, 23.2 s, 64 words. Experiment: geography flip by distance rather than direction. Map land built from real coastlines. Result pending.
 - 2026-12-22 exploded / Paris 2024 Olympic gold medal: 529 g, only 6 g gold (~1%), silver core, 18 g Eiffel Tower iron (paris.fr, NPR): misnamed-object myth-bust, spoken question hook ('Is an Olympic gold medal really gold?'), claim + number on title card, statement YT title with number, take card two hard numbers ('6 g of gold. / Out of 529 g.'), 21.5 s, 66 words. Experiment: misnamed-object format on a famous non-household object. Result pending. Gold plating drawn thicker than real so it shows.
+- 2027-01-01 cosmic / Saturn would float: 764 Earths by volume, 95 Earth masses, density 0.687 g/cm³ (NASA fact sheet): spoken question hook ('Could a whole planet float in a bathtub?'), Earth+Moon then Saturn, counter 764, statement YT title with number, 22.2 s, 62 words. Experiment: the twist is a property (density) rather than a size ratio. Result pending.
